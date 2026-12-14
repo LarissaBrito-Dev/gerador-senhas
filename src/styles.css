@@ -1,0 +1,52 @@
+/* Base = celular (Mobile First) */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  background: #f2f4f8;
+  color: #161b26;
+}
+header { background: #1f3a8a; color: #fff; padding: 1.25rem 1rem; text-align: center; }
+header h1, header p { margin: 0; }
+header h1 { font-size: 1.6rem; }
+main { display: grid; gap: 1rem; padding: 1rem; max-width: 60rem; margin: 0 auto; }
+.cartao { background: #fff; border: 1px solid #cdd3e0; border-radius: 12px; padding: 1rem; min-width: 0; }
+.cartao h2 { margin-top: 0; font-size: 1.2rem; }
+.rotulo { display: block; font-weight: 600; margin-bottom: 0.25rem; }
+.numero {
+  width: 100%; min-height: 48px; padding: 0.5rem 0.75rem;
+  font: inherit; border: 2px solid #667085; border-radius: 8px;
+}
+.numero[aria-invalid='true'] { border-color: #a4161a; }
+.erro { color: #a4161a; margin: 0.25rem 0 0; font-weight: 600; }
+fieldset { border: 0; padding: 0; margin: 1rem 0 0; }
+.opcao { display: flex; align-items: center; gap: 0.75rem; min-height: 48px; cursor: pointer; }
+.opcao input { width: 1.25rem; height: 1.25rem; accent-color: #1f3a8a; }
+.botoes { display: grid; grid-template-columns: 2fr 1fr; gap: 0.5rem; margin-top: 1rem; }
+button {
+  width: 100%; min-height: 48px; font: inherit; font-weight: 700; cursor: pointer;
+  color: #fff; background: #1f3a8a; border: 2px solid #1f3a8a; border-radius: 8px;
+}
+button.secundario { background: #fff; color: #1f3a8a; }
+:focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
+.vazio { color: #475067; text-align: center; margin: 1.5rem 0 0.5rem; }
+.resultado { margin-top: 1.5rem; border-top: 2px dashed #cdd3e0; }
+.senha {
+  display: block; padding: 0.75rem; background: #eef1fb; border-radius: 8px;
+  font-family: ui-monospace, monospace; font-size: 1.2rem;
+  overflow-wrap: anywhere; user-select: all;
+}
+.forca { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.forca meter { flex: 1; min-width: 6rem; }
+.fraca strong { color: #a4161a; }
+.media strong { color: #8a4b00; }
+.forte strong { color: #146c2e; }
+footer { text-align: center; padding: 1rem; }
+a { color: #1f3a8a; }
+
+/* Tablet e desktop */
+@media (min-width: 48rem) {
+  main { grid-template-columns: 3fr 2fr; align-items: start; padding: 2rem; gap: 1.5rem; }
+  .cartao { padding: 1.5rem; }
+}
