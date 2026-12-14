@@ -87,7 +87,7 @@ export default function App() {
         </section>
         <Instrucoes />
       </main>
-      <Footer nome="Larissa" site="https://GRSLB.com" />
+      <Footer nome="Larissa" site="https://LarissaBrito-Dev.com" />
     </>
   )
 }
