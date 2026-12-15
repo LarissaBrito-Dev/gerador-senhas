@@ -62,7 +62,14 @@ Em `src/App.jsx`, altere `<Footer nome="SEU NOME" site="https://seusite.com" />`
 - A força é uma estimativa por tamanho e variedade; não verifica vazamentos.
 - A cópia exige HTTPS ou localhost.
 
-## Entrega
-- Repositório:
-- Aplicação publicada:
-- Vídeo (link obrigatório na entrega):
+## Tecnologias
+- React
+- Vite
+- JavaScript
+- HTML e CSS (Mobile First)
+- Web Crypto API, Clipboard API e localStorage
+- GitHub Actions e GitHub Pages
+
+## Links
+- Repositório: https://github.com/LarissaBrito-Dev/gerador-senhas
+- Aplicação: https://larissabrito-dev.github.io/gerador-senhas/
